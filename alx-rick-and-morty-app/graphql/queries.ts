@@ -18,3 +18,5 @@ export const GET_EPISODES = gql`
     }
   }
 `;
+
+//This defines a GraphQL query your UI will use to fetch episodes.
